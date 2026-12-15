@@ -4,24 +4,24 @@
 class Spore < Formula
   desc "Distributed AI inference node for the Spore network"
   homepage "https://sporeintel.com"
-  version "0.7.33"
+  version "0.7.35"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://api.sporeintel.com/api/releases/0.7.33/macos/arm64/spore_0_7_33_macos_arm64_x8o7sxz5ha.tar.gz"
-      sha256 "da63f5d65509034f0758cdea8841c4e3d93553c4c8ebc8741273f0326b5dc7fe"
+      url "https://api.sporeintel.com/api/releases/0.7.35/macos/arm64/spore_0_7_35_macos_arm64_8tftk6sr7k.tar.gz"
+      sha256 "af6d3e5ac07659fbd491792b5470db97462d81aba5401c1b27c19b0f4c3ef89a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://api.sporeintel.com/api/releases/0.7.33/linux/aarch64/spore_0_7_33_linux_aarch64_oiejniq6of.tar.gz"
-      sha256 "42be6f6869a76ee2f2210f62196118210a737df284a77963fbf673ca8e384f72"
+      url "https://api.sporeintel.com/api/releases/0.7.35/linux/aarch64/spore_0_7_35_linux_aarch64_bg8m6yhnrl.tar.gz"
+      sha256 "cae2487d1ba8d0eba783ea5cfdecc243bc40b0dd5556279008419f10cdaa68f2"
     end
     on_intel do
-      url "https://api.sporeintel.com/api/releases/0.7.33/linux/x86_64/spore_0_7_33_linux_x86_64_6ppsxigqtd.tar.gz"
-      sha256 "db7de20f4dcea21ce763d5d79221da78c9fefbede45339f4a1e3248bd7944d2e"
+      url "https://api.sporeintel.com/api/releases/0.7.35/linux/x86_64/spore_0_7_35_linux_x86_64_cdwj3bxp79.tar.gz"
+      sha256 "b684a0f0e95cd4f304c25ee468f4066f05dfb13c97169ebda81ad2045485e55c"
     end
   end
 
